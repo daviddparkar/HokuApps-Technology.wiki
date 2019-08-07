@@ -9,7 +9,7 @@ How can HokuApps Technology transform your business operation?
 • RAD cross-platform compatibility makes it a must-have model for every development. Which means it works on Android, iOS and Web devices.
 • We create a configuration that works perfectly for your business and link all existing legacy systems with new systems.
 
-RAD is, undoubtedly, the best methodology for developing quality software. If you want your software to be efficient from development to launch, then HokuApps is here for you. We provide a platform for clients to develop their app with more flexibility, scalability and productivity. [HokuApps technology](https://www.hokuapps.com/) is different because of its automated engines, solutions that refine the user experience, delivering best-in-class customer results.
+RAD is, undoubtedly, the best methodology for developing quality software. If you want your software to be efficient from development to launch, then HokuApps is here for you. We provide a platform for clients to develop their app with more flexibility, scalability and productivity. [HokuApps technology](https://www.reuters.com/brandfeatures/venture-capital/article?id=140700) is different because of its automated engines, solutions that refine the user experience, delivering best-in-class customer results.
 
 > With HokuApps Rapid Application Development Platform, businesses can embark on their Digital Transformation Journey with ease> 
 
