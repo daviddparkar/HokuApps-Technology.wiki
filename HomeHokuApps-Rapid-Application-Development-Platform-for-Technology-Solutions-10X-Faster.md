@@ -1,6 +1,7 @@
 The HokuApps [Rapid Application Development](https://www.hokuapps.com/products/rapid-application-development-platform/) platform develops custom cross-platform applications for any business ten times faster than any traditional app development methodologies. Unlike traditional methods, the RAD methodology uses predefined prototyping techniques and tools to produce software applications. For tool integration, RAD uses an interactive Graphic User Interface (GUI) to drag and drop the required software application components.
 
 According to a research report titled “Global Rapid Application Development Market Analysis Trends, Applications, Analysis, Growth, and Forecast to 2028” by [MarketResearch.biz](https://marketresearch.biz/report/rapid-application-development-market/request-sample/), the demand for Digital Transformation is driving higher demand for RAD technology. Without software development techniques like RAD, companies are going to find it increasingly difficult to keep pace with their competitors.
+> With HokuApps Rapid Application Development Platform, businesses can embark on their Digital Transformation Journey with ease
 
 How can HokuApps Technology transform your business operation?
 
