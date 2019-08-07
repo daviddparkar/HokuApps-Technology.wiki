@@ -11,7 +11,6 @@ How can HokuApps Technology transform your business operation?
 
 RAD is, undoubtedly, the best methodology for developing quality software. If you want your software to be efficient from development to launch, then HokuApps is here for you. We provide a platform for clients to develop their app with more flexibility, scalability and productivity. [HokuApps technology](https://www.reuters.com/brandfeatures/venture-capital/article?id=140700) is different because of its automated engines, solutions that refine the user experience, delivering best-in-class customer results.
 
-> With HokuApps Rapid Application Development Platform, businesses can embark on their Digital Transformation Journey with ease> 
+**About HokuApps**
 
-About HokuApps
 HokuApps is one of the fastest growing rapid application development platforms that empowers organizations to develop fast and innovative technology solutions. With main headquarters in Singapore, the rapid application development platform has enhanced mobile and data integration capabilities to enable companies to quickly deploy mobile and web applications. HokuApps empowers organizations to usher in their digital transformation journey to better engage with customers, partners, and employees.
